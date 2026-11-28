@@ -1,68 +1,68 @@
 {
- "fetched": "2026-11-28T19:02:02.652Z",
+ "fetched": "2026-11-28T19:17:04.571Z",
  "stations": {
+  "IALIMO14": {
+   "obsTime": 1795893362,
+   "temp": 16.8,
+   "dewpt": 14.5,
+   "humidity": 86,
+   "pressure": 1000.3
+  },
   "IARGYR10": {
-   "obsTime": 1795892490,
-   "temp": 17.2,
-   "dewpt": 13.9,
-   "humidity": 81,
+   "obsTime": 1795893340,
+   "temp": 17.5,
+   "dewpt": 14.4,
+   "humidity": 83,
    "pressure": 1016.6
   },
-  "IARGYR7": {
-   "obsTime": 1795892490,
-   "temp": 17,
-   "dewpt": 13.7,
-   "humidity": 81,
-   "pressure": 1015.6
-  },
   "IARGYR9": {
-   "obsTime": 1795892383,
+   "obsTime": 1795893318,
    "temp": 17.3,
-   "dewpt": 14.2,
-   "humidity": 82,
+   "dewpt": 14.4,
+   "humidity": 83,
    "pressure": 1002.7
   },
+  "IARGYR7": {
+   "obsTime": 1795893402,
+   "temp": 17.2,
+   "dewpt": 14,
+   "humidity": 82,
+   "pressure": 1015.6
+  },
   "IALIMO16": {
-   "obsTime": 1795892495,
-   "temp": 17.3,
-   "dewpt": 14.3,
+   "obsTime": 1795893396,
+   "temp": 17.2,
+   "dewpt": 14.2,
    "humidity": 83,
    "pressure": 1001.7
   },
-  "IALIMO14": {
-   "obsTime": 1795892462,
-   "temp": 16.9,
-   "dewpt": 14.3,
-   "humidity": 85,
-   "pressure": 1000.3
-  },
   "IILIOU4": {
-   "obsTime": 1795892508,
-   "temp": 17,
-   "dewpt": 13.5,
-   "humidity": 80,
-   "pressure": 1004.4
+   "obsTime": 1795893404,
+   "temp": 17.2,
+   "dewpt": 13.9,
+   "humidity": 81,
+   "pressure": 1004.1
   },
   "IMARAT19": {
-   "obsTime": 1795892515,
-   "temp": 17,
-   "dewpt": 16,
-   "humidity": 94,
+   "obsTime": 1795893415,
+   "temp": 16.5,
+   "dewpt": 15.8,
+   "humidity": 95,
    "pressure": 1011.9
   },
   "IMARAT24": {
-   "obsTime": 1795892515,
-   "temp": 17.5,
-   "dewpt": 16.3,
-   "humidity": 92,
+   "obsTime": 1795893414,
+   "temp": 16.9,
+   "dewpt": 15.8,
+   "humidity": 93,
    "pressure": 1000
   },
   "IMARAT16": {
-   "obsTime": 1795892400,
-   "temp": 16.9,
-   "dewpt": -39.7,
+   "obsTime": 1795893000,
+   "temp": 16.7,
+   "dewpt": -39.8,
    "humidity": 1,
-   "pressure": 1011.9
+   "pressure": 1011.5
   }
  }
 }
