@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-01T22:01:36.888Z",
+ "fetched": "2026-12-01T22:16:32.922Z",
  "stations": {
-  "IARGYR9": {
-   "obsTime": 1796162347,
-   "temp": 5.3,
-   "dewpt": 2.1,
-   "humidity": 80,
-   "pressure": 1017.3
-  },
   "IALIMO14": {
-   "obsTime": 1796162461,
+   "obsTime": 1796163361,
    "temp": 5.3,
    "dewpt": 2.2,
    "humidity": 80,
    "pressure": 1014.9
   },
-  "IARGYR10": {
-   "obsTime": 1796162397,
-   "temp": 5.1,
-   "dewpt": 1.8,
-   "humidity": 79,
-   "pressure": 1031.2
-  },
   "IALIMO16": {
-   "obsTime": 1796162462,
-   "temp": 5.6,
-   "dewpt": 1.8,
-   "humidity": 77,
+   "obsTime": 1796163365,
+   "temp": 5.7,
+   "dewpt": 1.7,
+   "humidity": 76,
    "pressure": 1014.6
   },
   "IARGYR7": {
-   "obsTime": 1796162464,
+   "obsTime": 1796163364,
    "temp": 5.2,
    "dewpt": 1.8,
    "humidity": 79,
-   "pressure": 1025.1
+   "pressure": 1025.4
+  },
+  "IARGYR10": {
+   "obsTime": 1796163319,
+   "temp": 5.1,
+   "dewpt": 1.9,
+   "humidity": 80,
+   "pressure": 1031.2
+  },
+  "IARGYR9": {
+   "obsTime": 1796163282,
+   "temp": 5.1,
+   "dewpt": 1.9,
+   "humidity": 80,
+   "pressure": 1017.3
   },
   "IILIOU4": {
-   "obsTime": 1796162471,
+   "obsTime": 1796163367,
    "temp": 5.4,
-   "dewpt": 1.5,
-   "humidity": 76,
+   "dewpt": 1.7,
+   "humidity": 77,
    "pressure": 1019
   },
-  "IMARAT24": {
-   "obsTime": 1796162478,
-   "temp": 6.4,
-   "dewpt": 3,
-   "humidity": 79,
-   "pressure": 1013.9
-  },
-  "IMARAT19": {
-   "obsTime": 1796162478,
-   "temp": 6.5,
-   "dewpt": 2.9,
-   "humidity": 78,
+  "IMARAT16": {
+   "obsTime": 1796163000,
+   "temp": 6.1,
+   "dewpt": 2.2,
+   "humidity": 76,
    "pressure": 1027.1
   },
-  "IMARAT16": {
-   "obsTime": 1796162400,
-   "temp": 6,
-   "dewpt": 1.9,
-   "humidity": 75,
-   "pressure": 1026.8
+  "IMARAT24": {
+   "obsTime": 1796163378,
+   "temp": 6.5,
+   "dewpt": 3.2,
+   "humidity": 79,
+   "pressure": 1014.9
+  },
+  "IMARAT19": {
+   "obsTime": 1796163378,
+   "temp": 6.3,
+   "dewpt": 3.2,
+   "humidity": 81,
+   "pressure": 1027.1
   }
  }
 }
