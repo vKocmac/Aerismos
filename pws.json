@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-03T17:16:35.720Z",
+ "fetched": "2026-12-03T17:31:56.878Z",
  "stations": {
   "IALIMO16": {
-   "obsTime": 1796318170,
-   "temp": 8.9,
-   "dewpt": 0,
-   "humidity": 54,
+   "obsTime": 1796319094,
+   "temp": 8.8,
+   "dewpt": -0.4,
+   "humidity": 53,
    "pressure": 1014.6
   },
   "IARGYR9": {
-   "obsTime": 1796318065,
-   "temp": 8.6,
-   "dewpt": 0,
-   "humidity": 55,
-   "pressure": 1017.6
-  },
-  "IALIMO14": {
-   "obsTime": 1796318161,
-   "temp": 8.3,
-   "dewpt": 0.3,
-   "humidity": 57,
-   "pressure": 1015.2
-  },
-  "IARGYR10": {
-   "obsTime": 1796318160,
+   "obsTime": 1796318998,
    "temp": 8.4,
    "dewpt": -0.2,
    "humidity": 55,
-   "pressure": 1031.2
+   "pressure": 1017.6
   },
   "IARGYR7": {
-   "obsTime": 1796318168,
+   "obsTime": 1796319090,
    "temp": 8.7,
-   "dewpt": -0.2,
+   "dewpt": -0.4,
+   "humidity": 53,
+   "pressure": 1025.7
+  },
+  "IALIMO14": {
+   "obsTime": 1796319001,
+   "temp": 8.4,
+   "dewpt": 0.2,
+   "humidity": 56,
+   "pressure": 1015.6
+  },
+  "IARGYR10": {
+   "obsTime": 1796319075,
+   "temp": 8.4,
+   "dewpt": -0.4,
    "humidity": 54,
-   "pressure": 1025.4
+   "pressure": 1031.2
   },
   "IILIOU4": {
-   "obsTime": 1796318181,
-   "temp": 8.7,
-   "dewpt": -0.3,
-   "humidity": 53,
+   "obsTime": 1796319099,
+   "temp": 8.6,
+   "dewpt": -0.7,
+   "humidity": 52,
    "pressure": 1019.3
   },
-  "IMARAT24": {
-   "obsTime": 1796318179,
-   "temp": 9.9,
-   "dewpt": 0.1,
-   "humidity": 51,
-   "pressure": 1013.9
-  },
   "IMARAT19": {
-   "obsTime": 1796318190,
+   "obsTime": 1796319102,
    "temp": 10.1,
-   "dewpt": 0.7,
-   "humidity": 52,
+   "dewpt": 0,
+   "humidity": 50,
    "pressure": 1027.1
   },
   "IMARAT16": {
-   "obsTime": 1796317800,
+   "obsTime": 1796319000,
    "temp": 9.6,
-   "dewpt": 1.4,
-   "humidity": 57,
+   "dewpt": 1.2,
+   "humidity": 56,
    "pressure": 1026.8
+  },
+  "IMARAT24": {
+   "obsTime": 1796319103,
+   "temp": 10,
+   "dewpt": 0.6,
+   "humidity": 52,
+   "pressure": 1013.9
   }
  }
 }
