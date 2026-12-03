@@ -1,64 +1,64 @@
 {
- "fetched": "2026-12-03T17:47:00.164Z",
+ "fetched": "2026-12-03T18:02:20.504Z",
  "stations": {
-  "IALIMO16": {
-   "obsTime": 1796319994,
+  "IALIMO14": {
+   "obsTime": 1796320861,
+   "temp": 8.1,
+   "dewpt": 0.3,
+   "humidity": 58,
+   "pressure": 1015.9
+  },
+  "IARGYR7": {
+   "obsTime": 1796320912,
    "temp": 8.7,
-   "dewpt": -0.2,
-   "humidity": 54,
+   "dewpt": -0.6,
+   "humidity": 52,
+   "pressure": 1025.7
+  },
+  "IARGYR10": {
+   "obsTime": 1796320841,
+   "temp": 8.6,
+   "dewpt": -0.7,
+   "humidity": 52,
+   "pressure": 1031.5
+  },
+  "IALIMO16": {
+   "obsTime": 1796320906,
+   "temp": 8.6,
+   "dewpt": -0.1,
+   "humidity": 55,
    "pressure": 1014.6
   },
   "IARGYR9": {
-   "obsTime": 1796319930,
+   "obsTime": 1796320777,
    "temp": 8.6,
-   "dewpt": -0.2,
-   "humidity": 54,
+   "dewpt": -0.5,
+   "humidity": 53,
    "pressure": 1017.6
   },
-  "IARGYR10": {
-   "obsTime": 1796319990,
-   "temp": 8.4,
-   "dewpt": -0.7,
-   "humidity": 53,
-   "pressure": 1031.2
-  },
-  "IARGYR7": {
-   "obsTime": 1796319990,
-   "temp": 8.7,
-   "dewpt": -0.4,
-   "humidity": 53,
-   "pressure": 1025.7
-  },
-  "IALIMO14": {
-   "obsTime": 1796319961,
-   "temp": 8.3,
-   "dewpt": 0.3,
-   "humidity": 57,
-   "pressure": 1015.6
-  },
   "IILIOU4": {
-   "obsTime": 1796320005,
-   "temp": 8.7,
-   "dewpt": -0.9,
-   "humidity": 51,
-   "pressure": 1019.3
+   "obsTime": 1796320917,
+   "temp": 8.6,
+   "dewpt": -1.2,
+   "humidity": 50,
+   "pressure": 1019.6
+  },
+  "IMARAT19": {
+   "obsTime": 1796320926,
+   "temp": 10.2,
+   "dewpt": 0.1,
+   "humidity": 50,
+   "pressure": 1027.1
   },
   "IMARAT24": {
-   "obsTime": 1796320003,
+   "obsTime": 1796320927,
    "temp": 9.8,
    "dewpt": 0,
    "humidity": 51,
    "pressure": 1013.9
   },
-  "IMARAT19": {
-   "obsTime": 1796320002,
-   "temp": 10.2,
-   "dewpt": 0.4,
-   "humidity": 51,
-   "pressure": 1027.1
-  },
   "IMARAT16": {
-   "obsTime": 1796319600,
+   "obsTime": 1796320800,
    "temp": 9.3,
    "dewpt": 1.3,
    "humidity": 57,
