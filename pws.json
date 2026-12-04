@@ -1,61 +1,68 @@
 {
- "fetched": "2026-12-04T05:47:14.023Z",
+ "fetched": "2026-12-04T06:01:52.709Z",
  "stations": {
-  "IALIMO16": {
-   "obsTime": 1796363204,
-   "temp": 8,
+  "IALIMO14": {
+   "obsTime": 1796364061,
+   "temp": 8.3,
+   "dewpt": 2.3,
+   "humidity": 66,
+   "pressure": 1016.3
+  },
+  "IARGYR9": {
+   "obsTime": 1796363982,
+   "temp": 8.1,
+   "dewpt": 1.7,
+   "humidity": 64,
+   "pressure": 1019
+  },
+  "IARGYR7": {
+   "obsTime": 1796364088,
+   "temp": 7.9,
    "dewpt": 1.5,
+   "humidity": 64,
+   "pressure": 1026.8
+  },
+  "IALIMO16": {
+   "obsTime": 1796364068,
+   "temp": 8.3,
+   "dewpt": 1.8,
    "humidity": 64,
    "pressure": 1015.6
   },
   "IARGYR10": {
-   "obsTime": 1796363171,
-   "temp": 7.5,
-   "dewpt": 1.4,
-   "humidity": 65,
+   "obsTime": 1796364021,
+   "temp": 7.9,
+   "dewpt": 1.5,
+   "humidity": 64,
    "pressure": 1032.2
   },
-  "IARGYR7": {
-   "obsTime": 1796363202,
-   "temp": 7.5,
-   "dewpt": 1.2,
-   "humidity": 64,
-   "pressure": 1026.4
-  },
-  "IARGYR9": {
-   "obsTime": 1796363131,
-   "temp": 7.8,
-   "dewpt": 1.5,
-   "humidity": 65,
-   "pressure": 1018.3
-  },
-  "IALIMO14": {
-   "obsTime": 1796363161,
-   "temp": 7.6,
-   "dewpt": 1.8,
-   "humidity": 67,
-   "pressure": 1016.6
-  },
   "IILIOU4": {
-   "obsTime": 1796363220,
-   "temp": 7.7,
-   "dewpt": 0.9,
-   "humidity": 62,
+   "obsTime": 1796364100,
+   "temp": 8.1,
+   "dewpt": 1,
+   "humidity": 61,
    "pressure": 1020.3
   },
+  "IMARAT24": {
+   "obsTime": 1796364090,
+   "temp": 8.4,
+   "dewpt": 2.5,
+   "humidity": 67,
+   "pressure": 1015.9
+  },
   "IMARAT19": {
-   "obsTime": 1796363214,
-   "temp": 9.5,
-   "dewpt": 3.1,
-   "humidity": 64,
+   "obsTime": 1796364102,
+   "temp": 10.3,
+   "dewpt": 3.3,
+   "humidity": 62,
    "pressure": 1028.8
   },
-  "IMARAT24": {
-   "obsTime": 1796363226,
+  "IMARAT16": {
+   "obsTime": 1796364000,
    "temp": 8.1,
-   "dewpt": 2,
-   "humidity": 66,
-   "pressure": 1015.9
+   "dewpt": 3.4,
+   "humidity": 72,
+   "pressure": 1028.4
   }
  }
 }
