@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-06T17:01:40.118Z",
+ "fetched": "2026-12-06T17:16:52.451Z",
  "stations": {
-  "IALIMO16": {
-   "obsTime": 1796576465,
-   "temp": 5.4,
-   "dewpt": 1.3,
-   "humidity": 75,
-   "pressure": 1017.6
-  },
-  "IARGYR7": {
-   "obsTime": 1796576472,
-   "temp": 4.8,
-   "dewpt": 1.1,
-   "humidity": 77,
-   "pressure": 1028.1
+  "IARGYR9": {
+   "obsTime": 1796577314,
+   "temp": 5,
+   "dewpt": 1.7,
+   "humidity": 79,
+   "pressure": 1020.3
   },
   "IALIMO14": {
-   "obsTime": 1796576461,
-   "temp": 5.1,
-   "dewpt": 1.6,
+   "obsTime": 1796577361,
+   "temp": 5.2,
+   "dewpt": 1.7,
    "humidity": 78,
    "pressure": 1017.9
   },
   "IARGYR10": {
-   "obsTime": 1796576452,
-   "temp": 5,
-   "dewpt": 1.4,
+   "obsTime": 1796577367,
+   "temp": 4.8,
+   "dewpt": 1.2,
    "humidity": 78,
    "pressure": 1034.2
   },
-  "IARGYR9": {
-   "obsTime": 1796576379,
-   "temp": 5,
-   "dewpt": 1.5,
-   "humidity": 78,
-   "pressure": 1020.3
-  },
-  "IILIOU4": {
-   "obsTime": 1796576480,
-   "temp": 5.1,
+  "IALIMO16": {
+   "obsTime": 1796577377,
+   "temp": 5.4,
    "dewpt": 1,
-   "humidity": 75,
-   "pressure": 1022
+   "humidity": 74,
+   "pressure": 1017.6
+  },
+  "IARGYR7": {
+   "obsTime": 1796577384,
+   "temp": 4.8,
+   "dewpt": 1.1,
+   "humidity": 77,
+   "pressure": 1028.4
   },
   "IMARAT24": {
-   "obsTime": 1796576490,
-   "temp": 5.9,
-   "dewpt": 2.6,
-   "humidity": 80,
-   "pressure": 1016.9
+   "obsTime": 1796577402,
+   "temp": 6,
+   "dewpt": 2.4,
+   "humidity": 78,
+   "pressure": 1017.9
   },
   "IMARAT19": {
-   "obsTime": 1796576491,
-   "temp": 5.9,
-   "dewpt": 2.6,
+   "obsTime": 1796577403,
+   "temp": 6,
+   "dewpt": 2.7,
    "humidity": 80,
    "pressure": 1029.8
   },
   "IMARAT16": {
-   "obsTime": 1796576400,
+   "obsTime": 1796577000,
    "temp": 5.5,
    "dewpt": 1.8,
    "humidity": 77,
-   "pressure": 1029.5
+   "pressure": 1029.8
+  },
+  "IILIOU4": {
+   "obsTime": 1796577398,
+   "temp": 5.1,
+   "dewpt": 0.8,
+   "humidity": 74,
+   "pressure": 1022
   }
  }
 }
