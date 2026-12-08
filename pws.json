@@ -1,67 +1,67 @@
 {
- "fetched": "2026-12-08T19:01:19.947Z",
+ "fetched": "2026-12-08T19:26:45.376Z",
  "stations": {
-  "IALIMO14": {
-   "obsTime": 1796756399,
-   "temp": 7.3,
-   "dewpt": 0.9,
-   "humidity": 64,
-   "pressure": 1014.2
-  },
   "IALIMO16": {
-   "obsTime": 1796756448,
-   "temp": 7.4,
-   "dewpt": 0.7,
-   "humidity": 63,
+   "obsTime": 1796757973,
+   "temp": 7.2,
+   "dewpt": 1.1,
+   "humidity": 66,
    "pressure": 1013.5
   },
-  "IARGYR10": {
-   "obsTime": 1796756409,
-   "temp": 6.9,
-   "dewpt": 0.8,
-   "humidity": 66,
-   "pressure": 1030.5
-  },
   "IARGYR9": {
-   "obsTime": 1796756318,
-   "temp": 6.9,
-   "dewpt": 0.9,
-   "humidity": 66,
+   "obsTime": 1796757843,
+   "temp": 6.7,
+   "dewpt": 1.4,
+   "humidity": 69,
    "pressure": 1016.6
   },
+  "IARGYR10": {
+   "obsTime": 1796757913,
+   "temp": 6.9,
+   "dewpt": 1.1,
+   "humidity": 67,
+   "pressure": 1030.1
+  },
+  "IALIMO14": {
+   "obsTime": 1796757959,
+   "temp": 6.8,
+   "dewpt": 0.9,
+   "humidity": 66,
+   "pressure": 1013.9
+  },
   "IARGYR7": {
-   "obsTime": 1796756454,
-   "temp": 7.5,
+   "obsTime": 1796757978,
+   "temp": 7.6,
    "dewpt": 0.9,
    "humidity": 63,
-   "pressure": 1024.4
+   "pressure": 1024
   },
   "IILIOU4": {
-   "obsTime": 1796756460,
-   "temp": 6.7,
-   "dewpt": 0.6,
-   "humidity": 65,
+   "obsTime": 1796757996,
+   "temp": 6.5,
+   "dewpt": 0.8,
+   "humidity": 67,
    "pressure": 1017.9
   },
   "IMARAT24": {
-   "obsTime": 1796756467,
-   "temp": 3.3,
-   "dewpt": 1.9,
-   "humidity": 91,
+   "obsTime": 1796757991,
+   "temp": 2.7,
+   "dewpt": 1.2,
+   "humidity": 90,
    "pressure": 1012.9
   },
   "IMARAT16": {
-   "obsTime": 1796756400,
-   "temp": 3.7,
-   "dewpt": -10.7,
-   "humidity": 34,
+   "obsTime": 1796757600,
+   "temp": 2.9,
+   "dewpt": -8.1,
+   "humidity": 44,
    "pressure": 1025.7
   },
   "IMARAT19": {
-   "obsTime": 1796756466,
-   "temp": 3.5,
+   "obsTime": 1796757990,
+   "temp": 4.2,
    "dewpt": 0.6,
-   "humidity": 81,
+   "humidity": 78,
    "pressure": 1026.1
   }
  }
