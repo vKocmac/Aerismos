@@ -1,67 +1,67 @@
 {
- "fetched": "2026-12-08T08:31:44.659Z",
+ "fetched": "2026-12-08T08:46:31.465Z",
  "stations": {
-  "IARGYR10": {
-   "obsTime": 1796718618,
-   "temp": 7.1,
-   "dewpt": 0,
-   "humidity": 61,
-   "pressure": 1034.9
-  },
   "IARGYR9": {
-   "obsTime": 1796718572,
-   "temp": 7.2,
+   "obsTime": 1796719425,
+   "temp": 7.5,
    "dewpt": 0.1,
-   "humidity": 61,
-   "pressure": 1021.7
-  },
-  "IALIMO16": {
-   "obsTime": 1796718666,
-   "temp": 7.1,
-   "dewpt": 0.2,
-   "humidity": 62,
-   "pressure": 1018.6
-  },
-  "IARGYR7": {
-   "obsTime": 1796718654,
-   "temp": 6.5,
-   "dewpt": 0,
-   "humidity": 63,
-   "pressure": 1028.8
+   "humidity": 60,
+   "pressure": 1021
   },
   "IALIMO14": {
-   "obsTime": 1796718659,
+   "obsTime": 1796719559,
+   "temp": 8.3,
+   "dewpt": 1,
+   "humidity": 60,
+   "pressure": 1019
+  },
+  "IALIMO16": {
+   "obsTime": 1796719567,
    "temp": 7.2,
-   "dewpt": 0.7,
-   "humidity": 63,
-   "pressure": 1019.3
+   "dewpt": 0,
+   "humidity": 61,
+   "pressure": 1018.6
+  },
+  "IARGYR10": {
+   "obsTime": 1796719534,
+   "temp": 7.2,
+   "dewpt": -0.2,
+   "humidity": 59,
+   "pressure": 1034.9
+  },
+  "IARGYR7": {
+   "obsTime": 1796719566,
+   "temp": 6.6,
+   "dewpt": -0.5,
+   "humidity": 61,
+   "pressure": 1029.1
   },
   "IILIOU4": {
-   "obsTime": 1796718669,
-   "temp": 7,
-   "dewpt": -0.5,
-   "humidity": 59,
-   "pressure": 1023.4
+   "obsTime": 1796719581,
+   "temp": 7.3,
+   "dewpt": -0.7,
+   "humidity": 57,
+   "pressure": 1023
   },
   "IMARAT24": {
-   "obsTime": 1796718679,
-   "temp": 6.7,
-   "dewpt": 1.5,
+   "obsTime": 1796719583,
+   "temp": 6.8,
+   "dewpt": 1.6,
    "humidity": 70,
    "pressure": 1017.9
   },
-  "IMARAT19": {
-   "obsTime": 1796718678,
-   "temp": 6.6,
-   "dewpt": 2.2,
-   "humidity": 74,
-   "pressure": 1030.8
-  },
   "IMARAT16": {
-   "obsTime": 1796718600,
-   "temp": 6.3,
-   "dewpt": 2,
+   "obsTime": 1796719200,
+   "temp": 6.4,
+   "dewpt": 2.1,
    "humidity": 74,
+   "pressure": 1030.5
+  },
+  "IMARAT19": {
+   "obsTime": 1796719578,
+   "temp": 6.7,
+   "dewpt": 2,
+   "humidity": 72,
    "pressure": 1030.8
   }
  }
