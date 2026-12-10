@@ -1,60 +1,67 @@
 {
- "fetched": "2026-12-10T08:16:15.879Z",
+ "fetched": "2026-12-10T08:31:28.511Z",
  "stations": {
+  "IARGYR9": {
+   "obsTime": 1796891320,
+   "temp": 15,
+   "dewpt": 7.5,
+   "humidity": 61,
+   "pressure": 1009.5
+  },
   "IALIMO14": {
-   "obsTime": 1796890499,
-   "temp": 15.8,
-   "dewpt": 7.8,
-   "humidity": 59,
+   "obsTime": 1796891399,
+   "temp": 15.3,
+   "dewpt": 7.6,
+   "humidity": 60,
    "pressure": 1007.5
   },
+  "IARGYR7": {
+   "obsTime": 1796891440,
+   "temp": 15.2,
+   "dewpt": 6.9,
+   "humidity": 58,
+   "pressure": 1017.6
+  },
   "IARGYR10": {
-   "obsTime": 1796890516,
-   "temp": 15.7,
-   "dewpt": 7.6,
-   "humidity": 59,
-   "pressure": 1023.4
-  },
-  "IALIMO16": {
-   "obsTime": 1796890543,
-   "temp": 16.6,
-   "dewpt": 7.4,
-   "humidity": 55,
-   "pressure": 1006.8
-  },
-  "IARGYR9": {
-   "obsTime": 1796890465,
+   "obsTime": 1796891431,
    "temp": 15.8,
    "dewpt": 7.5,
    "humidity": 58,
-   "pressure": 1009.5
+   "pressure": 1023.4
   },
-  "IMARAT24": {
-   "obsTime": 1796890566,
-   "temp": 14.2,
-   "dewpt": 7.8,
-   "humidity": 66,
-   "pressure": 1006.1
+  "IALIMO16": {
+   "obsTime": 1796891431,
+   "temp": 16,
+   "dewpt": 7.1,
+   "humidity": 56,
+   "pressure": 1006.8
   },
   "IILIOU4": {
-   "obsTime": 1796890554,
-   "temp": 16.5,
-   "dewpt": 6.9,
-   "humidity": 53,
-   "pressure": 1011.2
+   "obsTime": 1796891450,
+   "temp": 14.3,
+   "dewpt": 6.4,
+   "humidity": 59,
+   "pressure": 1011.5
+  },
+  "IMARAT24": {
+   "obsTime": 1796891455,
+   "temp": 14.9,
+   "dewpt": 8.8,
+   "humidity": 67,
+   "pressure": 1006.1
   },
   "IMARAT19": {
-   "obsTime": 1796890566,
-   "temp": 14.3,
-   "dewpt": 7.9,
-   "humidity": 66,
+   "obsTime": 1796891454,
+   "temp": 14.7,
+   "dewpt": 8.2,
+   "humidity": 65,
    "pressure": 1019
   },
   "IMARAT16": {
-   "obsTime": 1796890200,
-   "temp": 13.4,
-   "dewpt": 8.7,
-   "humidity": 73,
+   "obsTime": 1796891400,
+   "temp": 13.7,
+   "dewpt": 8.8,
+   "humidity": 72,
    "pressure": 1018.6
   }
  }
