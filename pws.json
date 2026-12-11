@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-11T12:31:20.129Z",
+ "fetched": "2026-12-11T12:46:18.047Z",
  "stations": {
-  "IALIMO16": {
-   "obsTime": 1796992250,
-   "temp": 15.7,
-   "dewpt": 8.1,
-   "humidity": 61,
-   "pressure": 1000.7
-  },
   "IALIMO14": {
-   "obsTime": 1796992259,
-   "temp": 15.4,
-   "dewpt": 8.2,
-   "humidity": 62,
-   "pressure": 1001.7
+   "obsTime": 1796993099,
+   "temp": 15.3,
+   "dewpt": 8.3,
+   "humidity": 63,
+   "pressure": 1001.4
   },
   "IARGYR7": {
-   "obsTime": 1796992256,
-   "temp": 15.2,
-   "dewpt": 7.4,
-   "humidity": 60,
-   "pressure": 1011.9
+   "obsTime": 1796993144,
+   "temp": 14.6,
+   "dewpt": 7.6,
+   "humidity": 63,
+   "pressure": 1011.5
   },
   "IARGYR9": {
-   "obsTime": 1796992152,
-   "temp": 16.8,
-   "dewpt": 8.6,
+   "obsTime": 1796993091,
+   "temp": 16.5,
+   "dewpt": 8.3,
    "humidity": 59,
    "pressure": 1003.4
   },
+  "IALIMO16": {
+   "obsTime": 1796993138,
+   "temp": 15.8,
+   "dewpt": 8.4,
+   "humidity": 62,
+   "pressure": 1000.7
+  },
   "IARGYR10": {
-   "obsTime": 1796992253,
-   "temp": 16.1,
-   "dewpt": 8.3,
-   "humidity": 60,
+   "obsTime": 1796993107,
+   "temp": 15.6,
+   "dewpt": 8.1,
+   "humidity": 61,
    "pressure": 1017.3
   },
   "IILIOU4": {
-   "obsTime": 1796992264,
-   "temp": 16,
+   "obsTime": 1796993160,
+   "temp": 16.5,
    "dewpt": 7.7,
-   "humidity": 58,
+   "humidity": 56,
    "pressure": 1005.4
   },
   "IMARAT24": {
-   "obsTime": 1796992266,
-   "temp": 16.3,
-   "dewpt": 10.6,
+   "obsTime": 1796993166,
+   "temp": 16.2,
+   "dewpt": 10.5,
    "humidity": 69,
    "pressure": 1000
   },
-  "IMARAT19": {
-   "obsTime": 1796992266,
-   "temp": 15.9,
-   "dewpt": 10.2,
-   "humidity": 69,
-   "pressure": 1012.9
-  },
   "IMARAT16": {
-   "obsTime": 1796992200,
-   "temp": 15.9,
+   "obsTime": 1796992800,
+   "temp": 15.8,
    "dewpt": 10.6,
    "humidity": 71,
    "pressure": 1012.2
+  },
+  "IMARAT19": {
+   "obsTime": 1796993166,
+   "temp": 16.1,
+   "dewpt": 10.4,
+   "humidity": 69,
+   "pressure": 1011.9
   }
  }
 }
