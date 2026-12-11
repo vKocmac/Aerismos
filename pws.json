@@ -1,64 +1,64 @@
 {
- "fetched": "2026-12-11T20:01:25.815Z",
+ "fetched": "2026-12-11T20:16:17.611Z",
  "stations": {
+  "IALIMO14": {
+   "obsTime": 1797020099,
+   "temp": 11.9,
+   "dewpt": 9.3,
+   "humidity": 84,
+   "pressure": 1000.3
+  },
+  "IALIMO16": {
+   "obsTime": 1797020145,
+   "temp": 12.1,
+   "dewpt": 9,
+   "humidity": 82,
+   "pressure": 999.7
+  },
+  "IARGYR9": {
+   "obsTime": 1797020044,
+   "temp": 12.2,
+   "dewpt": 9.7,
+   "humidity": 85,
+   "pressure": 1002.7
+  },
+  "IARGYR7": {
+   "obsTime": 1797020155,
+   "temp": 13,
+   "dewpt": 9.4,
+   "humidity": 79,
+   "pressure": 1010.5
+  },
   "IARGYR10": {
-   "obsTime": 1797019242,
-   "temp": 12.9,
+   "obsTime": 1797020092,
+   "temp": 13,
    "dewpt": 9.7,
    "humidity": 81,
    "pressure": 1016.6
   },
-  "IARGYR9": {
-   "obsTime": 1797019173,
-   "temp": 12.2,
-   "dewpt": 9.6,
-   "humidity": 84,
-   "pressure": 1002.7
-  },
-  "IALIMO16": {
-   "obsTime": 1797019253,
-   "temp": 12.2,
-   "dewpt": 9.3,
-   "humidity": 83,
-   "pressure": 999.7
-  },
-  "IALIMO14": {
-   "obsTime": 1797019260,
-   "temp": 12.1,
-   "dewpt": 9.7,
-   "humidity": 85,
-   "pressure": 1000.3
-  },
-  "IARGYR7": {
-   "obsTime": 1797019255,
-   "temp": 12.9,
-   "dewpt": 9.1,
-   "humidity": 78,
-   "pressure": 1010.5
-  },
   "IILIOU4": {
-   "obsTime": 1797019271,
-   "temp": 12.6,
-   "dewpt": 9.1,
+   "obsTime": 1797020151,
+   "temp": 12.4,
+   "dewpt": 8.9,
    "humidity": 79,
    "pressure": 1004.4
   },
-  "IMARAT19": {
-   "obsTime": 1797019278,
-   "temp": 9,
-   "dewpt": 7.6,
-   "humidity": 91,
-   "pressure": 1011.9
-  },
   "IMARAT24": {
-   "obsTime": 1797019266,
-   "temp": 7.5,
-   "dewpt": 6.4,
+   "obsTime": 1797020166,
+   "temp": 7.1,
+   "dewpt": 5.9,
    "humidity": 92,
    "pressure": 999
   },
+  "IMARAT19": {
+   "obsTime": 1797020166,
+   "temp": 9.2,
+   "dewpt": 8,
+   "humidity": 92,
+   "pressure": 1010.8
+  },
   "IMARAT16": {
-   "obsTime": 1797019200,
+   "obsTime": 1797019800,
    "temp": 7.9,
    "dewpt": -45.2,
    "humidity": 1,
