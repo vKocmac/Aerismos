@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-12T08:30:59.987Z",
+ "fetched": "2026-12-12T08:46:28.832Z",
  "stations": {
   "IALIMO16": {
-   "obsTime": 1797064229,
-   "temp": 15.9,
-   "dewpt": 12.7,
+   "obsTime": 1797065166,
+   "temp": 16,
+   "dewpt": 12.8,
    "humidity": 82,
    "pressure": 995.6
   },
-  "IARGYR9": {
-   "obsTime": 1797064147,
-   "temp": 16.1,
-   "dewpt": 13.2,
-   "humidity": 83,
-   "pressure": 998.3
+  "IARGYR7": {
+   "obsTime": 1797065156,
+   "temp": 15.7,
+   "dewpt": 12.4,
+   "humidity": 81,
+   "pressure": 1006.1
   },
   "IARGYR10": {
-   "obsTime": 1797064229,
-   "temp": 15.9,
+   "obsTime": 1797065144,
+   "temp": 16.1,
    "dewpt": 12.9,
-   "humidity": 82,
+   "humidity": 81,
    "pressure": 1012.2
   },
-  "IARGYR7": {
-   "obsTime": 1797064232,
-   "temp": 15.5,
-   "dewpt": 12.5,
-   "humidity": 82,
-   "pressure": 1006.4
-  },
   "IALIMO14": {
-   "obsTime": 1797064199,
-   "temp": 15.6,
-   "dewpt": 12.9,
+   "obsTime": 1797065159,
+   "temp": 15.8,
+   "dewpt": 13.1,
    "humidity": 84,
    "pressure": 996.3
   },
+  "IARGYR9": {
+   "obsTime": 1797065081,
+   "temp": 16.2,
+   "dewpt": 13.2,
+   "humidity": 82,
+   "pressure": 998.3
+  },
   "IILIOU4": {
-   "obsTime": 1797064246,
-   "temp": 15.7,
-   "dewpt": 12.3,
+   "obsTime": 1797065174,
+   "temp": 15.8,
+   "dewpt": 12.4,
    "humidity": 80,
    "pressure": 1000
   },
+  "IMARAT24": {
+   "obsTime": 1797065178,
+   "temp": 15,
+   "dewpt": 13.4,
+   "humidity": 90,
+   "pressure": 993.9
+  },
   "IMARAT19": {
-   "obsTime": 1797064254,
-   "temp": 15.4,
-   "dewpt": 13.6,
+   "obsTime": 1797065179,
+   "temp": 15.6,
+   "dewpt": 13.8,
    "humidity": 89,
    "pressure": 1006.8
   },
-  "IMARAT24": {
-   "obsTime": 1797064254,
-   "temp": 14.8,
-   "dewpt": 13.3,
-   "humidity": 91,
-   "pressure": 993.9
-  },
   "IMARAT16": {
-   "obsTime": 1797064200,
-   "temp": 14.7,
-   "dewpt": -41,
+   "obsTime": 1797064800,
+   "temp": 14.8,
+   "dewpt": -40.9,
    "humidity": 1,
-   "pressure": 1007.1
+   "pressure": 1006.8
   }
  }
 }
