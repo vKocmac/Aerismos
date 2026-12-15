@@ -1,67 +1,67 @@
 {
- "fetched": "2026-12-15T19:46:20.520Z",
+ "fetched": "2026-12-15T20:07:36.886Z",
  "stations": {
-  "IARGYR9": {
-   "obsTime": 1797363872,
-   "temp": 9.7,
-   "dewpt": 3.6,
-   "humidity": 66,
-   "pressure": 1015.2
-  },
-  "IALIMO16": {
-   "obsTime": 1797363943,
-   "temp": 10,
-   "dewpt": 3.7,
-   "humidity": 65,
-   "pressure": 1012.9
-  },
-  "IARGYR7": {
-   "obsTime": 1797363942,
-   "temp": 9.7,
-   "dewpt": 3.4,
-   "humidity": 65,
-   "pressure": 1015.6
-  },
   "IALIMO14": {
-   "obsTime": 1797363897,
-   "temp": 9.7,
-   "dewpt": 4.1,
-   "humidity": 68,
+   "obsTime": 1797365217,
+   "temp": 9.3,
+   "dewpt": 4.3,
+   "humidity": 71,
    "pressure": 1013.5
   },
+  "IARGYR9": {
+   "obsTime": 1797365162,
+   "temp": 9.4,
+   "dewpt": 3.6,
+   "humidity": 68,
+   "pressure": 1015.9
+  },
   "IARGYR10": {
-   "obsTime": 1797363943,
-   "temp": 9.6,
+   "obsTime": 1797365187,
+   "temp": 9.3,
    "dewpt": 3.3,
+   "humidity": 67,
+   "pressure": 1029.5
+  },
+  "IARGYR7": {
+   "obsTime": 1797365228,
+   "temp": 9.4,
+   "dewpt": 3.1,
    "humidity": 65,
-   "pressure": 1029.1
+   "pressure": 1015.9
+  },
+  "IALIMO16": {
+   "obsTime": 1797365229,
+   "temp": 9.6,
+   "dewpt": 3.9,
+   "humidity": 68,
+   "pressure": 1012.9
   },
   "IILIOU4": {
-   "obsTime": 1797363952,
-   "temp": 9.8,
+   "obsTime": 1797365232,
+   "temp": 9.5,
    "dewpt": 3.3,
-   "humidity": 64,
+   "humidity": 65,
    "pressure": 1017.6
   },
   "IMARAT19": {
-   "obsTime": 1797363966,
-   "temp": 11,
-   "dewpt": 3.9,
-   "humidity": 62,
-   "pressure": 1025.1
+   "obsTime": 1797365250,
+   "temp": 10.9,
+   "dewpt": 4.3,
+   "humidity": 64,
+   "pressure": 1026.1
   },
   "IMARAT16": {
-   "obsTime": 1797363600,
+   "obsTime": 1797364800,
    "temp": 10.7,
    "dewpt": 4.8,
    "humidity": 67,
    "pressure": 1025.1
   },
   "IMARAT24": {
-   "obsTime": 1797363967,
+   "obsTime": 1797365239,
    "temp": 11.1,
-   "dewpt": 3.8,
-   "humidity": 61,
+   "dewpt": 4,
+   "humidity": 62,
    "pressure": 1011.9
   }
  }
