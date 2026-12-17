@@ -1,67 +1,67 @@
 {
- "fetched": "2026-12-17T16:46:13.993Z",
+ "fetched": "2026-12-17T17:01:20.770Z",
  "stations": {
-  "IARGYR10": {
-   "obsTime": 1797525875,
+  "IALIMO14": {
+   "obsTime": 1797526797,
    "temp": 11.2,
-   "dewpt": 3.3,
-   "humidity": 58,
-   "pressure": 1030.5
+   "dewpt": 4.4,
+   "humidity": 63,
+   "pressure": 1014.6
   },
   "IARGYR9": {
-   "obsTime": 1797525875,
-   "temp": 10.9,
-   "dewpt": 3.6,
+   "obsTime": 1797526725,
+   "temp": 10.8,
+   "dewpt": 3.4,
    "humidity": 61,
    "pressure": 1016.9
   },
+  "IARGYR10": {
+   "obsTime": 1797526790,
+   "temp": 11.1,
+   "dewpt": 2.9,
+   "humidity": 57,
+   "pressure": 1030.8
+  },
   "IARGYR7": {
-   "obsTime": 1797525929,
-   "temp": 11.4,
-   "dewpt": 3.1,
+   "obsTime": 1797526842,
+   "temp": 11.3,
+   "dewpt": 3,
    "humidity": 57,
    "pressure": 1016.9
   },
   "IALIMO16": {
-   "obsTime": 1797525923,
-   "temp": 11.6,
-   "dewpt": 4.2,
-   "humidity": 61,
-   "pressure": 1013.5
-  },
-  "IALIMO14": {
-   "obsTime": 1797525897,
-   "temp": 11.3,
+   "obsTime": 1797526847,
+   "temp": 11.4,
    "dewpt": 4.3,
    "humidity": 62,
-   "pressure": 1014.6
-  },
-  "IMARAT24": {
-   "obsTime": 1797525942,
-   "temp": 7.5,
-   "dewpt": 5.6,
-   "humidity": 87,
-   "pressure": 1012.9
+   "pressure": 1013.5
   },
   "IILIOU4": {
-   "obsTime": 1797525949,
-   "temp": 10.7,
+   "obsTime": 1797526861,
+   "temp": 10.6,
    "dewpt": 3.2,
    "humidity": 60,
    "pressure": 1018.3
   },
-  "IMARAT19": {
-   "obsTime": 1797525942,
-   "temp": 8.2,
-   "dewpt": 6.3,
+  "IMARAT24": {
+   "obsTime": 1797526867,
+   "temp": 7.2,
+   "dewpt": 5.3,
    "humidity": 88,
-   "pressure": 1026.1
+   "pressure": 1012.9
   },
   "IMARAT16": {
-   "obsTime": 1797525600,
-   "temp": 7.6,
-   "dewpt": -11.2,
-   "humidity": 25,
+   "obsTime": 1797526800,
+   "temp": 7.3,
+   "dewpt": -16.9,
+   "humidity": 16,
+   "pressure": 1026.1
+  },
+  "IMARAT19": {
+   "obsTime": 1797526866,
+   "temp": 8,
+   "dewpt": 6.3,
+   "humidity": 89,
    "pressure": 1026.1
   }
  }
