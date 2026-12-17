@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-17T12:46:18.793Z",
+ "fetched": "2026-12-17T13:01:24.191Z",
  "stations": {
-  "IARGYR7": {
-   "obsTime": 1797511544,
-   "temp": 15.2,
-   "dewpt": 2,
-   "humidity": 41,
+  "IARGYR10": {
+   "obsTime": 1797512385,
+   "temp": 14.7,
+   "dewpt": 2.8,
+   "humidity": 45,
+   "pressure": 1030.5
+  },
+  "IARGYR9": {
+   "obsTime": 1797512328,
+   "temp": 15.8,
+   "dewpt": 3.3,
+   "humidity": 43,
    "pressure": 1016.6
   },
   "IALIMO14": {
-   "obsTime": 1797511497,
-   "temp": 14.9,
-   "dewpt": 4,
-   "humidity": 48,
+   "obsTime": 1797512397,
+   "temp": 15.7,
+   "dewpt": 4.1,
+   "humidity": 46,
    "pressure": 1014.2
   },
-  "IARGYR10": {
-   "obsTime": 1797511535,
-   "temp": 14.8,
-   "dewpt": 2.6,
-   "humidity": 44,
-   "pressure": 1030.5
-  },
   "IALIMO16": {
-   "obsTime": 1797511541,
-   "temp": 15,
+   "obsTime": 1797512441,
+   "temp": 15.1,
    "dewpt": 3.7,
    "humidity": 47,
    "pressure": 1013.5
   },
-  "IARGYR9": {
-   "obsTime": 1797511479,
-   "temp": 15.5,
-   "dewpt": 3.3,
+  "IARGYR7": {
+   "obsTime": 1797512431,
+   "temp": 14.5,
+   "dewpt": 2.3,
    "humidity": 44,
    "pressure": 1016.6
   },
   "IILIOU4": {
-   "obsTime": 1797511565,
+   "obsTime": 1797512445,
    "temp": 15.3,
    "dewpt": 2.1,
    "humidity": 41,
-   "pressure": 1018.3
-  },
-  "IMARAT19": {
-   "obsTime": 1797511566,
-   "temp": 14.8,
-   "dewpt": 7.3,
-   "humidity": 61,
-   "pressure": 1026.1
+   "pressure": 1017.9
   },
   "IMARAT24": {
-   "obsTime": 1797511566,
-   "temp": 15.8,
-   "dewpt": 6.5,
-   "humidity": 54,
+   "obsTime": 1797512454,
+   "temp": 16.1,
+   "dewpt": 7.5,
+   "humidity": 57,
    "pressure": 1012.9
   },
   "IMARAT16": {
-   "obsTime": 1797511200,
-   "temp": 15.1,
+   "obsTime": 1797512400,
+   "temp": 14.8,
    "dewpt": 7.8,
-   "humidity": 62,
-   "pressure": 1025.7
+   "humidity": 63,
+   "pressure": 1025.4
+  },
+  "IMARAT19": {
+   "obsTime": 1797512454,
+   "temp": 14.8,
+   "dewpt": 7.8,
+   "humidity": 63,
+   "pressure": 1026.1
   }
  }
 }
