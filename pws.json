@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-17T12:16:06.230Z",
+ "fetched": "2026-12-17T12:31:09.015Z",
  "stations": {
   "IARGYR10": {
-   "obsTime": 1797509700,
-   "temp": 15.1,
-   "dewpt": 2.2,
-   "humidity": 42,
-   "pressure": 1030.8
-  },
-  "IARGYR9": {
-   "obsTime": 1797509602,
-   "temp": 16.1,
-   "dewpt": 2.8,
-   "humidity": 41,
-   "pressure": 1016.9
+   "obsTime": 1797510619,
+   "temp": 15,
+   "dewpt": 2.5,
+   "humidity": 43,
+   "pressure": 1030.5
   },
   "IALIMO14": {
-   "obsTime": 1797509697,
-   "temp": 14.8,
-   "dewpt": 2.7,
-   "humidity": 44,
+   "obsTime": 1797510597,
+   "temp": 15.1,
+   "dewpt": 3.6,
+   "humidity": 46,
    "pressure": 1014.6
   },
-  "IARGYR7": {
-   "obsTime": 1797509741,
-   "temp": 16,
-   "dewpt": 2,
-   "humidity": 39,
-   "pressure": 1016.9
-  },
   "IALIMO16": {
-   "obsTime": 1797509740,
+   "obsTime": 1797510640,
    "temp": 14.3,
-   "dewpt": 3,
-   "humidity": 47,
+   "dewpt": 3.3,
+   "humidity": 48,
    "pressure": 1013.5
   },
+  "IARGYR9": {
+   "obsTime": 1797510546,
+   "temp": 15.3,
+   "dewpt": 3.3,
+   "humidity": 45,
+   "pressure": 1016.6
+  },
+  "IARGYR7": {
+   "obsTime": 1797510644,
+   "temp": 15.7,
+   "dewpt": 2.5,
+   "humidity": 41,
+   "pressure": 1016.6
+  },
   "IILIOU4": {
-   "obsTime": 1797509741,
+   "obsTime": 1797510653,
    "temp": 15.5,
-   "dewpt": 0.5,
-   "humidity": 36,
+   "dewpt": 1.6,
+   "humidity": 39,
    "pressure": 1018.3
   },
   "IMARAT24": {
-   "obsTime": 1797509754,
-   "temp": 15.5,
-   "dewpt": 7.3,
-   "humidity": 58,
+   "obsTime": 1797510654,
+   "temp": 15.7,
+   "dewpt": 6.9,
+   "humidity": 56,
    "pressure": 1012.9
   },
   "IMARAT19": {
-   "obsTime": 1797509754,
-   "temp": 14.8,
-   "dewpt": 7,
-   "humidity": 60,
+   "obsTime": 1797510654,
+   "temp": 15.1,
+   "dewpt": 7.6,
+   "humidity": 61,
    "pressure": 1026.1
   },
   "IMARAT16": {
-   "obsTime": 1797509400,
-   "temp": 14.6,
-   "dewpt": 7.8,
-   "humidity": 64,
-   "pressure": 1026.1
+   "obsTime": 1797510600,
+   "temp": 14.9,
+   "dewpt": 7.9,
+   "humidity": 63,
+   "pressure": 1025.7
   }
  }
 }
