@@ -1,66 +1,66 @@
 {
- "fetched": "2026-12-18T16:50:18.663Z",
+ "fetched": "2026-12-18T17:01:10.268Z",
  "stations": {
-  "IARGYR9": {
-   "obsTime": 1797612454,
-   "temp": 11.9,
-   "dewpt": 7.3,
-   "humidity": 74,
-   "pressure": 1016.3
-  },
   "IALIMO14": {
-   "obsTime": 1797612537,
-   "temp": 11.9,
-   "dewpt": 7.4,
-   "humidity": 74,
+   "obsTime": 1797613197,
+   "temp": 11.7,
+   "dewpt": 6.8,
+   "humidity": 72,
    "pressure": 1013.5
   },
-  "IARGYR10": {
-   "obsTime": 1797612568,
+  "IARGYR7": {
+   "obsTime": 1797613240,
    "temp": 12.1,
-   "dewpt": 7.2,
-   "humidity": 72,
+   "dewpt": 7.6,
+   "humidity": 74,
+   "pressure": 1015.9
+  },
+  "IARGYR10": {
+   "obsTime": 1797613223,
+   "temp": 12.2,
+   "dewpt": 8,
+   "humidity": 76,
    "pressure": 1029.5
   },
   "IALIMO16": {
-   "obsTime": 1797612571,
-   "temp": 12.1,
-   "dewpt": 7.3,
+   "obsTime": 1797613243,
+   "temp": 12,
+   "dewpt": 7.2,
    "humidity": 73,
    "pressure": 1012.9
   },
-  "IARGYR7": {
-   "obsTime": 1797612582,
-   "temp": 12.1,
-   "dewpt": 6.9,
-   "humidity": 71,
-   "pressure": 1015.9
-  },
-  "IMARAT24": {
-   "obsTime": 1797612595,
-   "temp": 9.7,
-   "dewpt": 8.1,
-   "humidity": 90,
-   "pressure": 1011.9
+  "IARGYR9": {
+   "obsTime": 1797613131,
+   "temp": 11.9,
+   "dewpt": 7.6,
+   "humidity": 76,
+   "pressure": 1016.3
   },
   "IILIOU4": {
-   "obsTime": 1797612587,
+   "obsTime": 1797613259,
    "temp": 11.3,
-   "dewpt": 5.8,
-   "humidity": 69,
+   "dewpt": 6,
+   "humidity": 70,
    "pressure": 1017.6
   },
+  "IMARAT24": {
+   "obsTime": 1797613255,
+   "temp": 9.3,
+   "dewpt": 7.9,
+   "humidity": 91,
+   "pressure": 1011.9
+  },
   "IMARAT16": {
-   "obsTime": 1797612000,
-   "temp": 10.2,
-   "dewpt": -43.7,
+   "obsTime": 1797613200,
+   "temp": 9.8,
+   "dewpt": -43.9,
    "humidity": 1,
    "pressure": 1024.7
   },
   "IMARAT19": {
-   "obsTime": 1797612594,
-   "temp": 10.2,
-   "dewpt": 9.1,
+   "obsTime": 1797613254,
+   "temp": 9.8,
+   "dewpt": 8.7,
    "humidity": 93,
    "pressure": 1025.1
   }
