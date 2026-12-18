@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-18T07:16:42.133Z",
+ "fetched": "2026-12-18T07:31:05.636Z",
  "stations": {
-  "IARGYR9": {
-   "obsTime": 1797578095,
-   "temp": 12.3,
-   "dewpt": 7.2,
-   "humidity": 71,
-   "pressure": 1017.3
-  },
   "IARGYR7": {
-   "obsTime": 1797578168,
-   "temp": 13,
-   "dewpt": 5.6,
-   "humidity": 61,
+   "obsTime": 1797579030,
+   "temp": 12.8,
+   "dewpt": 6.4,
+   "humidity": 65,
    "pressure": 1017.3
   },
   "IALIMO14": {
-   "obsTime": 1797578157,
-   "temp": 12.9,
-   "dewpt": 6.4,
-   "humidity": 65,
+   "obsTime": 1797578997,
+   "temp": 14.4,
+   "dewpt": 7.5,
+   "humidity": 63,
    "pressure": 1015.2
   },
   "IALIMO16": {
-   "obsTime": 1797578173,
-   "temp": 12.4,
-   "dewpt": 5.9,
-   "humidity": 65,
+   "obsTime": 1797579037,
+   "temp": 12.9,
+   "dewpt": 6.5,
+   "humidity": 66,
    "pressure": 1014.6
   },
   "IARGYR10": {
-   "obsTime": 1797578138,
+   "obsTime": 1797578991,
    "temp": 13.6,
-   "dewpt": 6.9,
-   "humidity": 64,
+   "dewpt": 6.5,
+   "humidity": 63,
    "pressure": 1031.2
   },
+  "IARGYR9": {
+   "obsTime": 1797578945,
+   "temp": 12.5,
+   "dewpt": 6.8,
+   "humidity": 68,
+   "pressure": 1017.3
+  },
   "IILIOU4": {
-   "obsTime": 1797578188,
-   "temp": 12.3,
-   "dewpt": 6.1,
+   "obsTime": 1797579052,
+   "temp": 12.2,
+   "dewpt": 6,
    "humidity": 66,
    "pressure": 1019
   },
-  "IMARAT19": {
-   "obsTime": 1797578190,
-   "temp": 9.5,
-   "dewpt": 8.4,
-   "humidity": 92,
-   "pressure": 1027.1
-  },
   "IMARAT24": {
-   "obsTime": 1797578191,
-   "temp": 8.2,
-   "dewpt": 7.5,
-   "humidity": 95,
+   "obsTime": 1797579055,
+   "temp": 9.1,
+   "dewpt": 8.5,
+   "humidity": 96,
    "pressure": 1013.9
   },
   "IMARAT16": {
-   "obsTime": 1797577800,
-   "temp": 7.4,
-   "dewpt": -45.4,
+   "obsTime": 1797579000,
+   "temp": 8.5,
+   "dewpt": -44.8,
    "humidity": 1,
-   "pressure": 1026.4
+   "pressure": 1026.8
+  },
+  "IMARAT19": {
+   "obsTime": 1797579054,
+   "temp": 9.8,
+   "dewpt": 8.4,
+   "humidity": 91,
+   "pressure": 1027.1
   }
  }
 }
