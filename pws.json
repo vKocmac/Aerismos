@@ -1,60 +1,67 @@
 {
- "fetched": "2026-12-19T07:46:14.818Z",
+ "fetched": "2026-12-19T08:01:11.188Z",
  "stations": {
-  "IARGYR10": {
-   "obsTime": 1797666315,
-   "temp": 14.4,
-   "dewpt": 9.2,
+  "IARGYR9": {
+   "obsTime": 1797667167,
+   "temp": 14.8,
+   "dewpt": 9.6,
    "humidity": 71,
-   "pressure": 1029.5
-  },
-  "IALIMO14": {
-   "obsTime": 1797666297,
-   "temp": 14.2,
-   "dewpt": 9.4,
-   "humidity": 73,
-   "pressure": 1013.5
+   "pressure": 1015.9
   },
   "IARGYR7": {
-   "obsTime": 1797666342,
+   "obsTime": 1797667242,
+   "temp": 13.8,
+   "dewpt": 8.9,
+   "humidity": 73,
+   "pressure": 1015.9
+  },
+  "IALIMO14": {
+   "obsTime": 1797667197,
+   "temp": 14,
+   "dewpt": 9.4,
+   "humidity": 74,
+   "pressure": 1013.5
+  },
+  "IARGYR10": {
+   "obsTime": 1797667230,
+   "temp": 14.2,
+   "dewpt": 9.2,
+   "humidity": 72,
+   "pressure": 1029.5
+  },
+  "IALIMO16": {
+   "obsTime": 1797667244,
+   "temp": 14,
+   "dewpt": 9.3,
+   "humidity": 74,
+   "pressure": 1012.9
+  },
+  "IILIOU4": {
+   "obsTime": 1797667257,
    "temp": 13.9,
    "dewpt": 8.7,
    "humidity": 71,
-   "pressure": 1015.9
-  },
-  "IARGYR9": {
-   "obsTime": 1797666231,
-   "temp": 15.3,
-   "dewpt": 9.6,
-   "humidity": 69,
-   "pressure": 1015.9
-  },
-  "IILIOU4": {
-   "obsTime": 1797666362,
-   "temp": 14,
-   "dewpt": 8.4,
-   "humidity": 69,
    "pressure": 1017.6
   },
-  "IMARAT19": {
-   "obsTime": 1797666366,
-   "temp": 13.8,
-   "dewpt": 9.6,
-   "humidity": 76,
-   "pressure": 1025.1
-  },
   "IMARAT24": {
-   "obsTime": 1797666366,
-   "temp": 13.4,
+   "obsTime": 1797667254,
+   "temp": 13.8,
    "dewpt": 9.8,
-   "humidity": 79,
+   "humidity": 77,
    "pressure": 1011.9
   },
-  "IMARAT16": {
-   "obsTime": 1797666000,
+  "IMARAT19": {
+   "obsTime": 1797667255,
    "temp": 13.6,
-   "dewpt": -0.5,
-   "humidity": 38,
+   "dewpt": 9.6,
+   "humidity": 77,
+   "pressure": 1025.1
+  },
+  "IMARAT16": {
+   "obsTime": 1797667200,
+   "temp": 13.4,
+   "dewpt": 5.8,
+   "humidity": 60,
    "pressure": 1024.7
   }
  }
