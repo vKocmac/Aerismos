@@ -1,66 +1,66 @@
 {
- "fetched": "2026-12-19T00:01:06.694Z",
+ "fetched": "2026-12-19T00:16:09.192Z",
  "stations": {
+  "IARGYR9": {
+   "obsTime": 1797639214,
+   "temp": 11.8,
+   "dewpt": 7.6,
+   "humidity": 76,
+   "pressure": 1014.6
+  },
+  "IARGYR10": {
+   "obsTime": 1797639340,
+   "temp": 12.2,
+   "dewpt": 7.3,
+   "humidity": 73,
+   "pressure": 1028.4
+  },
   "IALIMO14": {
-   "obsTime": 1797638397,
-   "temp": 11.6,
-   "dewpt": 7.8,
+   "obsTime": 1797639297,
+   "temp": 11.4,
+   "dewpt": 7.7,
    "humidity": 78,
    "pressure": 1012.9
   },
   "IALIMO16": {
-   "obsTime": 1797638431,
-   "temp": 11.7,
+   "obsTime": 1797639344,
+   "temp": 11.8,
    "dewpt": 7.5,
-   "humidity": 76,
+   "humidity": 75,
    "pressure": 1011.9
   },
-  "IARGYR9": {
-   "obsTime": 1797638366,
-   "temp": 11.9,
-   "dewpt": 7.8,
-   "humidity": 76,
-   "pressure": 1014.6
-  },
   "IARGYR7": {
-   "obsTime": 1797638444,
-   "temp": 12.3,
-   "dewpt": 7.4,
+   "obsTime": 1797639344,
+   "temp": 12.2,
+   "dewpt": 7.3,
    "humidity": 72,
    "pressure": 1014.9
   },
-  "IARGYR10": {
-   "obsTime": 1797638425,
-   "temp": 12.2,
-   "dewpt": 7.5,
-   "humidity": 74,
-   "pressure": 1028.4
-  },
   "IILIOU4": {
-   "obsTime": 1797638442,
-   "temp": 11.5,
+   "obsTime": 1797639354,
+   "temp": 11.9,
    "dewpt": 7.2,
-   "humidity": 75,
+   "humidity": 73,
    "pressure": 1016.6
   },
-  "IMARAT24": {
-   "obsTime": 1797638454,
-   "temp": 6.6,
-   "dewpt": 6,
-   "humidity": 96,
-   "pressure": 1010.8
-  },
   "IMARAT19": {
-   "obsTime": 1797638454,
-   "temp": 9.7,
-   "dewpt": 7.6,
-   "humidity": 87,
+   "obsTime": 1797639354,
+   "temp": 10.2,
+   "dewpt": 7.9,
+   "humidity": 86,
    "pressure": 1024
   },
+  "IMARAT24": {
+   "obsTime": 1797639354,
+   "temp": 7,
+   "dewpt": 6.3,
+   "humidity": 95,
+   "pressure": 1010.8
+  },
   "IMARAT16": {
-   "obsTime": 1797638400,
-   "temp": 7.8,
-   "dewpt": -45.2,
+   "obsTime": 1797639000,
+   "temp": 7.3,
+   "dewpt": -45.5,
    "humidity": 1,
    "pressure": 1023.7
   }
