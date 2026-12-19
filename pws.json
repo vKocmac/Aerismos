@@ -1,61 +1,68 @@
 {
- "fetched": "2026-12-19T11:31:29.501Z",
+ "fetched": "2026-12-19T11:46:23.854Z",
  "stations": {
-  "IARGYR7": {
-   "obsTime": 1797679854,
-   "temp": 15.2,
-   "dewpt": 9.9,
-   "humidity": 71,
-   "pressure": 1014.6
-  },
   "IALIMO16": {
-   "obsTime": 1797679849,
-   "temp": 15.8,
-   "dewpt": 10.7,
+   "obsTime": 1797680750,
+   "temp": 15.7,
+   "dewpt": 10.6,
    "humidity": 72,
    "pressure": 1011.9
   },
-  "IARGYR10": {
-   "obsTime": 1797679799,
-   "temp": 15.8,
-   "dewpt": 10.1,
-   "humidity": 69,
-   "pressure": 1028.4
+  "IALIMO14": {
+   "obsTime": 1797680757,
+   "temp": 15.9,
+   "dewpt": 10.8,
+   "humidity": 72,
+   "pressure": 1012.2
   },
   "IARGYR9": {
-   "obsTime": 1797679774,
-   "temp": 16.1,
-   "dewpt": 10.4,
-   "humidity": 69,
+   "obsTime": 1797680622,
+   "temp": 16.4,
+   "dewpt": 10.8,
+   "humidity": 70,
    "pressure": 1014.2
   },
-  "IILIOU4": {
-   "obsTime": 1797679849,
+  "IARGYR10": {
+   "obsTime": 1797680715,
+   "temp": 15.8,
+   "dewpt": 10.4,
+   "humidity": 70,
+   "pressure": 1028.1
+  },
+  "IARGYR7": {
+   "obsTime": 1797680754,
    "temp": 15.4,
-   "dewpt": 9.8,
-   "humidity": 69,
+   "dewpt": 10.1,
+   "humidity": 71,
+   "pressure": 1014.6
+  },
+  "IILIOU4": {
+   "obsTime": 1797680761,
+   "temp": 15.9,
+   "dewpt": 10,
+   "humidity": 68,
    "pressure": 1015.9
   },
-  "IMARAT24": {
-   "obsTime": 1797679866,
-   "temp": 16.5,
-   "dewpt": 11.3,
-   "humidity": 71,
-   "pressure": 1010.8
-  },
-  "IMARAT19": {
-   "obsTime": 1797679866,
-   "temp": 16.4,
-   "dewpt": 12.1,
-   "humidity": 76,
-   "pressure": 1023
-  },
   "IMARAT16": {
-   "obsTime": 1797679800,
+   "obsTime": 1797680400,
    "temp": 16.2,
    "dewpt": 10.7,
    "humidity": 70,
-   "pressure": 1023.4
+   "pressure": 1023
+  },
+  "IMARAT19": {
+   "obsTime": 1797680778,
+   "temp": 16.5,
+   "dewpt": 11.7,
+   "humidity": 73,
+   "pressure": 1023
+  },
+  "IMARAT24": {
+   "obsTime": 1797680766,
+   "temp": 16.6,
+   "dewpt": 11.7,
+   "humidity": 73,
+   "pressure": 1009.8
   }
  }
 }
