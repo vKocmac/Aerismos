@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-20T09:31:07.134Z",
+ "fetched": "2026-12-20T09:46:27.659Z",
  "stations": {
+  "IARGYR9": {
+   "obsTime": 1797759883,
+   "temp": 18.3,
+   "dewpt": 13.3,
+   "humidity": 73,
+   "pressure": 1014.2
+  },
+  "IARGYR7": {
+   "obsTime": 1797759954,
+   "temp": 16.9,
+   "dewpt": 12.4,
+   "humidity": 75,
+   "pressure": 1014.6
+  },
   "IALIMO16": {
-   "obsTime": 1797759039,
-   "temp": 17.5,
-   "dewpt": 13.4,
-   "humidity": 77,
+   "obsTime": 1797759964,
+   "temp": 17.4,
+   "dewpt": 13,
+   "humidity": 76,
    "pressure": 1011.9
   },
   "IARGYR10": {
-   "obsTime": 1797759033,
-   "temp": 17.1,
-   "dewpt": 12.8,
-   "humidity": 76,
+   "obsTime": 1797759948,
+   "temp": 18.3,
+   "dewpt": 13.1,
+   "humidity": 72,
    "pressure": 1028.4
   },
-  "IARGYR7": {
-   "obsTime": 1797759030,
-   "temp": 16.4,
-   "dewpt": 12.3,
-   "humidity": 77,
-   "pressure": 1014.6
-  },
   "IALIMO14": {
-   "obsTime": 1797758996,
-   "temp": 17.3,
-   "dewpt": 13.7,
-   "humidity": 79,
+   "obsTime": 1797759956,
+   "temp": 17.8,
+   "dewpt": 13.6,
+   "humidity": 76,
    "pressure": 1012.5
   },
-  "IARGYR9": {
-   "obsTime": 1797758943,
-   "temp": 18.1,
-   "dewpt": 13.3,
-   "humidity": 74,
-   "pressure": 1014.6
-  },
   "IILIOU4": {
-   "obsTime": 1797759048,
-   "temp": 17.3,
-   "dewpt": 12.7,
-   "humidity": 74,
+   "obsTime": 1797759960,
+   "temp": 17.5,
+   "dewpt": 12.4,
+   "humidity": 72,
    "pressure": 1016.3
   },
-  "IMARAT16": {
-   "obsTime": 1797759000,
-   "temp": 17.5,
-   "dewpt": 0.6,
-   "humidity": 32,
-   "pressure": 1023.4
-  },
   "IMARAT24": {
-   "obsTime": 1797759054,
-   "temp": 17.6,
-   "dewpt": 14.4,
-   "humidity": 82,
+   "obsTime": 1797759978,
+   "temp": 17.7,
+   "dewpt": 14,
+   "humidity": 79,
    "pressure": 1010.8
   },
   "IMARAT19": {
-   "obsTime": 1797759054,
-   "temp": 17.6,
+   "obsTime": 1797759978,
+   "temp": 17.9,
    "dewpt": 14.3,
-   "humidity": 81,
-   "pressure": 1024
+   "humidity": 80,
+   "pressure": 1023
+  },
+  "IMARAT16": {
+   "obsTime": 1797759600,
+   "temp": 17.6,
+   "dewpt": -0.2,
+   "humidity": 30,
+   "pressure": 1023.4
   }
  }
 }
