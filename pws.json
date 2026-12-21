@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-21T00:01:15.716Z",
+ "fetched": "2026-12-21T00:16:45.099Z",
  "stations": {
   "IALIMO16": {
-   "obsTime": 1797811237,
-   "temp": 15.3,
+   "obsTime": 1797812174,
+   "temp": 15.2,
    "dewpt": 11.6,
-   "humidity": 79,
-   "pressure": 1009.8
-  },
-  "IARGYR7": {
-   "obsTime": 1797811243,
-   "temp": 15,
-   "dewpt": 11.5,
    "humidity": 80,
-   "pressure": 1013.2
+   "pressure": 1010.8
   },
   "IARGYR10": {
-   "obsTime": 1797811209,
+   "obsTime": 1797812125,
    "temp": 15.3,
-   "dewpt": 11.8,
-   "humidity": 80,
+   "dewpt": 11.5,
+   "humidity": 79,
    "pressure": 1027.4
   },
+  "IARGYR7": {
+   "obsTime": 1797812179,
+   "temp": 15.1,
+   "dewpt": 11.5,
+   "humidity": 79,
+   "pressure": 1013.2
+  },
+  "IARGYR9": {
+   "obsTime": 1797812063,
+   "temp": 15.4,
+   "dewpt": 11.9,
+   "humidity": 80,
+   "pressure": 1013.5
+  },
   "IALIMO14": {
-   "obsTime": 1797811196,
+   "obsTime": 1797812156,
    "temp": 14.9,
    "dewpt": 11.8,
    "humidity": 82,
    "pressure": 1011.2
   },
-  "IARGYR9": {
-   "obsTime": 1797811131,
-   "temp": 15.3,
-   "dewpt": 11.9,
-   "humidity": 81,
-   "pressure": 1013.5
-  },
   "IILIOU4": {
-   "obsTime": 1797811254,
-   "temp": 15,
-   "dewpt": 11.2,
+   "obsTime": 1797812191,
+   "temp": 15.1,
+   "dewpt": 11.3,
    "humidity": 78,
    "pressure": 1014.9
   },
-  "IMARAT19": {
-   "obsTime": 1797811266,
-   "temp": 14.4,
+  "IMARAT24": {
+   "obsTime": 1797812191,
+   "temp": 15.1,
    "dewpt": 12,
-   "humidity": 86,
+   "humidity": 82,
+   "pressure": 1009.8
+  },
+  "IMARAT19": {
+   "obsTime": 1797812190,
+   "temp": 14.7,
+   "dewpt": 11.9,
+   "humidity": 84,
    "pressure": 1022
   },
-  "IMARAT24": {
-   "obsTime": 1797811267,
-   "temp": 15.1,
-   "dewpt": 12.3,
-   "humidity": 84,
-   "pressure": 1008.8
-  },
   "IMARAT16": {
-   "obsTime": 1797811200,
+   "obsTime": 1797811800,
    "temp": 15.1,
-   "dewpt": 2.9,
-   "humidity": 44,
-   "pressure": 1021.7
+   "dewpt": 4.1,
+   "humidity": 48,
+   "pressure": 1022
   }
  }
 }
