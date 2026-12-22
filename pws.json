@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-22T14:01:32.710Z",
+ "fetched": "2026-12-22T14:16:29.800Z",
  "stations": {
+  "IALIMO16": {
+   "obsTime": 1797948954,
+   "temp": 16,
+   "dewpt": 11.7,
+   "humidity": 76,
+   "pressure": 1002.7
+  },
   "IALIMO14": {
-   "obsTime": 1797948055,
-   "temp": 16.7,
-   "dewpt": 11.4,
-   "humidity": 71,
+   "obsTime": 1797948955,
+   "temp": 16.3,
+   "dewpt": 11.9,
+   "humidity": 75,
    "pressure": 1003.7
   },
+  "IARGYR7": {
+   "obsTime": 1797948952,
+   "temp": 16,
+   "dewpt": 11.1,
+   "humidity": 73,
+   "pressure": 1005.8
+  },
   "IARGYR9": {
-   "obsTime": 1797947977,
-   "temp": 17.6,
-   "dewpt": 11.9,
-   "humidity": 69,
+   "obsTime": 1797948829,
+   "temp": 17.3,
+   "dewpt": 12.2,
+   "humidity": 72,
    "pressure": 1005.8
   },
   "IARGYR10": {
-   "obsTime": 1797948007,
-   "temp": 16.7,
-   "dewpt": 11.1,
-   "humidity": 70,
+   "obsTime": 1797948922,
+   "temp": 16.2,
+   "dewpt": 11.5,
+   "humidity": 74,
    "pressure": 1020
   },
-  "IALIMO16": {
-   "obsTime": 1797948065,
-   "temp": 16.4,
-   "dewpt": 11.4,
-   "humidity": 73,
-   "pressure": 1002.7
-  },
-  "IARGYR7": {
-   "obsTime": 1797948064,
-   "temp": 16.6,
-   "dewpt": 10.9,
-   "humidity": 69,
-   "pressure": 1005.8
-  },
   "IILIOU4": {
-   "obsTime": 1797948067,
-   "temp": 17.1,
-   "dewpt": 10.2,
-   "humidity": 64,
-   "pressure": 1007.5
+   "obsTime": 1797948963,
+   "temp": 16.5,
+   "dewpt": 11,
+   "humidity": 70,
+   "pressure": 1007.8
+  },
+  "IMARAT16": {
+   "obsTime": 1797948600,
+   "temp": 18.3,
+   "dewpt": 11.6,
+   "humidity": 65,
+   "pressure": 1014.6
   },
   "IMARAT19": {
-   "obsTime": 1797948079,
-   "temp": 18,
-   "dewpt": 10.6,
-   "humidity": 62,
+   "obsTime": 1797948979,
+   "temp": 17.3,
+   "dewpt": 11.3,
+   "humidity": 68,
    "pressure": 1014.9
   },
   "IMARAT24": {
-   "obsTime": 1797948078,
-   "temp": 21.9,
-   "dewpt": 10,
-   "humidity": 47,
+   "obsTime": 1797948978,
+   "temp": 19.6,
+   "dewpt": 12.1,
+   "humidity": 62,
    "pressure": 1002
-  },
-  "IMARAT16": {
-   "obsTime": 1797948000,
-   "temp": 18.7,
-   "dewpt": 10,
-   "humidity": 57,
-   "pressure": 1014.2
   }
  }
 }
