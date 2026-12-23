@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-23T20:31:17.984Z",
+ "fetched": "2026-12-23T20:46:21.611Z",
  "stations": {
-  "IALIMO14": {
-   "obsTime": 1798057795,
-   "temp": 15.9,
-   "dewpt": 14.4,
-   "humidity": 91,
-   "pressure": 1003.7
-  },
-  "IARGYR10": {
-   "obsTime": 1798057820,
-   "temp": 16.4,
-   "dewpt": 14.7,
-   "humidity": 90,
-   "pressure": 1020
-  },
   "IALIMO16": {
-   "obsTime": 1798057829,
-   "temp": 16.2,
-   "dewpt": 14.6,
+   "obsTime": 1798058754,
+   "temp": 16.1,
+   "dewpt": 14.5,
    "humidity": 91,
    "pressure": 1002.7
   },
+  "IALIMO14": {
+   "obsTime": 1798058695,
+   "temp": 15.8,
+   "dewpt": 14.4,
+   "humidity": 91,
+   "pressure": 1004.1
+  },
+  "IARGYR7": {
+   "obsTime": 1798058752,
+   "temp": 16,
+   "dewpt": 14.2,
+   "humidity": 89,
+   "pressure": 1006.1
+  },
   "IARGYR9": {
-   "obsTime": 1798057699,
+   "obsTime": 1798058639,
    "temp": 16.2,
    "dewpt": 14.8,
    "humidity": 92,
    "pressure": 1005.8
   },
-  "IARGYR7": {
-   "obsTime": 1798057840,
+  "IARGYR10": {
+   "obsTime": 1798058739,
    "temp": 16.1,
-   "dewpt": 14.3,
-   "humidity": 89,
-   "pressure": 1006.1
+   "dewpt": 14.7,
+   "humidity": 91,
+   "pressure": 1020
   },
   "IILIOU4": {
-   "obsTime": 1798057841,
+   "obsTime": 1798058753,
    "temp": 16.2,
-   "dewpt": 13.9,
-   "humidity": 86,
-   "pressure": 1007.8
+   "dewpt": 14.1,
+   "humidity": 87,
+   "pressure": 1008.1
   },
   "IMARAT24": {
-   "obsTime": 1798057843,
-   "temp": 16.7,
-   "dewpt": 15.2,
+   "obsTime": 1798058767,
+   "temp": 16.6,
+   "dewpt": 15.1,
    "humidity": 91,
    "pressure": 1003
   },
+  "IMARAT16": {
+   "obsTime": 1798058400,
+   "temp": 17,
+   "dewpt": -17.5,
+   "humidity": 8,
+   "pressure": 1015.2
+  },
   "IMARAT19": {
-   "obsTime": 1798057855,
-   "temp": 16.6,
+   "obsTime": 1798058767,
+   "temp": 16.5,
    "dewpt": 15.3,
    "humidity": 92,
    "pressure": 1015.9
-  },
-  "IMARAT16": {
-   "obsTime": 1798057800,
-   "temp": 17.1,
-   "dewpt": -19.1,
-   "humidity": 7,
-   "pressure": 1014.9
   }
  }
 }
