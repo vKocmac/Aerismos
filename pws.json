@@ -1,66 +1,66 @@
 {
- "fetched": "2026-12-25T07:01:30.082Z",
+ "fetched": "2026-12-25T07:16:15.831Z",
  "stations": {
-  "IARGYR7": {
-   "obsTime": 1798182066,
-   "temp": 11.5,
-   "dewpt": 7.1,
-   "humidity": 74,
-   "pressure": 1003.7
-  },
   "IARGYR10": {
-   "obsTime": 1798182044,
-   "temp": 11.9,
-   "dewpt": 7.3,
-   "humidity": 74,
+   "obsTime": 1798182894,
+   "temp": 12.1,
+   "dewpt": 7.6,
+   "humidity": 75,
    "pressure": 1017.6
   },
-  "IARGYR9": {
-   "obsTime": 1798181984,
-   "temp": 11.9,
-   "dewpt": 7.5,
-   "humidity": 75,
-   "pressure": 1003.7
-  },
   "IALIMO16": {
-   "obsTime": 1798182057,
+   "obsTime": 1798182945,
    "temp": 11.9,
    "dewpt": 7.6,
    "humidity": 75,
    "pressure": 1000.7
   },
+  "IARGYR9": {
+   "obsTime": 1798182834,
+   "temp": 11.9,
+   "dewpt": 7.6,
+   "humidity": 76,
+   "pressure": 1003.7
+  },
+  "IARGYR7": {
+   "obsTime": 1798182942,
+   "temp": 11.9,
+   "dewpt": 7.4,
+   "humidity": 74,
+   "pressure": 1004.1
+  },
   "IALIMO14": {
-   "obsTime": 1798182054,
-   "temp": 11.6,
-   "dewpt": 7.7,
-   "humidity": 77,
-   "pressure": 1001.7
+   "obsTime": 1798182893,
+   "temp": 11.5,
+   "dewpt": 7.8,
+   "humidity": 78,
+   "pressure": 1002
   },
   "IILIOU4": {
-   "obsTime": 1798182078,
-   "temp": 11.6,
-   "dewpt": 7.1,
+   "obsTime": 1798182958,
+   "temp": 11.8,
+   "dewpt": 7.3,
    "humidity": 74,
    "pressure": 1005.8
   },
+  "IMARAT19": {
+   "obsTime": 1798182967,
+   "temp": 12.4,
+   "dewpt": 8.2,
+   "humidity": 76,
+   "pressure": 1012.9
+  },
   "IMARAT24": {
-   "obsTime": 1798182078,
-   "temp": 12.7,
-   "dewpt": 7.8,
+   "obsTime": 1798182954,
+   "temp": 12.6,
+   "dewpt": 7.7,
    "humidity": 72,
    "pressure": 1000
   },
-  "IMARAT19": {
-   "obsTime": 1798182079,
-   "temp": 12.1,
-   "dewpt": 8.3,
-   "humidity": 78,
-   "pressure": 1012.9
-  },
   "IMARAT16": {
-   "obsTime": 1798182000,
-   "temp": 12.2,
-   "dewpt": 7.9,
+   "obsTime": 1798182600,
+   "temp": 12.3,
+   "dewpt": 8,
    "humidity": 75,
    "pressure": 1012.9
   }
