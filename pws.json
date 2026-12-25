@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-25T19:31:39.034Z",
+ "fetched": "2026-12-25T19:46:21.733Z",
  "stations": {
-  "IARGYR9": {
-   "obsTime": 1798226981,
-   "temp": 10.5,
-   "dewpt": 8,
-   "humidity": 85,
-   "pressure": 1003.7
+  "IARGYR10": {
+   "obsTime": 1798227934,
+   "temp": 10.7,
+   "dewpt": 7.6,
+   "humidity": 82,
+   "pressure": 1017.6
+  },
+  "IALIMO14": {
+   "obsTime": 1798227893,
+   "temp": 10.6,
+   "dewpt": 7.6,
+   "humidity": 82,
+   "pressure": 1002.4
+  },
+  "IARGYR7": {
+   "obsTime": 1798227943,
+   "temp": 11.1,
+   "dewpt": 7.6,
+   "humidity": 79,
+   "pressure": 1004.1
   },
   "IALIMO16": {
-   "obsTime": 1798227074,
+   "obsTime": 1798227951,
    "temp": 10.8,
    "dewpt": 7.3,
    "humidity": 80,
    "pressure": 1000.7
   },
-  "IALIMO14": {
-   "obsTime": 1798227053,
-   "temp": 10.6,
-   "dewpt": 7.6,
-   "humidity": 82,
-   "pressure": 1002
-  },
-  "IARGYR7": {
-   "obsTime": 1798227079,
-   "temp": 11.1,
-   "dewpt": 7.2,
-   "humidity": 77,
+  "IARGYR9": {
+   "obsTime": 1798227829,
+   "temp": 10.4,
+   "dewpt": 8.3,
+   "humidity": 88,
    "pressure": 1004.1
   },
-  "IARGYR10": {
-   "obsTime": 1798227019,
-   "temp": 10.9,
-   "dewpt": 7.3,
-   "humidity": 79,
-   "pressure": 1017.6
-  },
   "IILIOU4": {
-   "obsTime": 1798227085,
-   "temp": 10.9,
-   "dewpt": 7,
-   "humidity": 77,
+   "obsTime": 1798227965,
+   "temp": 10.8,
+   "dewpt": 7.1,
+   "humidity": 78,
    "pressure": 1006.1
   },
   "IMARAT24": {
-   "obsTime": 1798227090,
-   "temp": 11.4,
-   "dewpt": 7.2,
+   "obsTime": 1798227966,
+   "temp": 11.3,
+   "dewpt": 7.1,
    "humidity": 76,
    "pressure": 1001
   },
+  "IMARAT19": {
+   "obsTime": 1798227967,
+   "temp": 10.7,
+   "dewpt": 8,
+   "humidity": 84,
+   "pressure": 1013.9
+  },
   "IMARAT16": {
-   "obsTime": 1798227000,
+   "obsTime": 1798227600,
    "temp": 10.9,
-   "dewpt": 7.3,
+   "dewpt": 7.2,
    "humidity": 78,
    "pressure": 1013.5
-  },
-  "IMARAT19": {
-   "obsTime": 1798227091,
-   "temp": 11,
-   "dewpt": 8,
-   "humidity": 82,
-   "pressure": 1013.9
   }
  }
 }
