@@ -1,60 +1,60 @@
 {
- "fetched": "2026-12-27T03:17:09.403Z",
+ "fetched": "2026-12-27T03:31:11.119Z",
  "stations": {
   "IARGYR7": {
-   "obsTime": 1798341388,
+   "obsTime": 1798342244,
    "temp": 9.8,
-   "dewpt": 5.9,
-   "humidity": 77,
-   "pressure": 1003.4
-  },
-  "IALIMO14": {
-   "obsTime": 1798341353,
-   "temp": 9.9,
-   "dewpt": 6.4,
-   "humidity": 79,
-   "pressure": 1002
-  },
-  "IARGYR10": {
-   "obsTime": 1798341364,
-   "temp": 9.8,
-   "dewpt": 5.9,
-   "humidity": 77,
-   "pressure": 1017.3
-  },
-  "IARGYR9": {
-   "obsTime": 1798341311,
-   "temp": 10,
-   "dewpt": 6.2,
-   "humidity": 78,
-   "pressure": 1003.4
+   "dewpt": 5.7,
+   "humidity": 76,
+   "pressure": 1003.7
   },
   "IALIMO16": {
-   "obsTime": 1798341386,
+   "obsTime": 1798342238,
    "temp": 10.2,
    "dewpt": 6,
    "humidity": 76,
    "pressure": 1000.7
   },
+  "IARGYR9": {
+   "obsTime": 1798342160,
+   "temp": 10,
+   "dewpt": 6.2,
+   "humidity": 78,
+   "pressure": 1003.7
+  },
+  "IALIMO14": {
+   "obsTime": 1798342193,
+   "temp": 9.8,
+   "dewpt": 6.4,
+   "humidity": 79,
+   "pressure": 1001.7
+  },
+  "IARGYR10": {
+   "obsTime": 1798342214,
+   "temp": 9.7,
+   "dewpt": 5.8,
+   "humidity": 77,
+   "pressure": 1017.3
+  },
   "IILIOU4": {
-   "obsTime": 1798341403,
-   "temp": 10.1,
-   "dewpt": 5.7,
-   "humidity": 74,
+   "obsTime": 1798342251,
+   "temp": 10,
+   "dewpt": 5.8,
+   "humidity": 75,
    "pressure": 1005.8
   },
   "IMARAT24": {
-   "obsTime": 1798341403,
-   "temp": 10.6,
-   "dewpt": 7.6,
-   "humidity": 82,
+   "obsTime": 1798342255,
+   "temp": 10.7,
+   "dewpt": 7.3,
+   "humidity": 80,
    "pressure": 1001
   },
   "IMARAT19": {
-   "obsTime": 1798341402,
-   "temp": 10.5,
-   "dewpt": 7.9,
-   "humidity": 84,
+   "obsTime": 1798342254,
+   "temp": 10.6,
+   "dewpt": 7.8,
+   "humidity": 83,
    "pressure": 1013.9
   }
  }
