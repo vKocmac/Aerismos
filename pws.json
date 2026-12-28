@@ -1,68 +1,61 @@
 {
- "fetched": "2026-12-28T14:31:31.059Z",
+ "fetched": "2026-12-28T14:46:44.210Z",
  "stations": {
-  "IARGYR7": {
-   "obsTime": 1798468266,
-   "temp": 13.1,
-   "dewpt": 4.2,
+  "IARGYR9": {
+   "obsTime": 1798469100,
+   "temp": 14,
+   "dewpt": 5,
    "humidity": 55,
    "pressure": 1007.8
   },
-  "IALIMO16": {
-   "obsTime": 1798468272,
-   "temp": 14,
-   "dewpt": 4.7,
-   "humidity": 54,
-   "pressure": 1004.7
-  },
-  "IARGYR9": {
-   "obsTime": 1798468165,
-   "temp": 14.4,
-   "dewpt": 5.1,
-   "humidity": 54,
-   "pressure": 1007.8
-  },
-  "IALIMO14": {
-   "obsTime": 1798468253,
-   "temp": 13.9,
-   "dewpt": 4.7,
-   "humidity": 54,
-   "pressure": 1005.8
+  "IARGYR7": {
+   "obsTime": 1798469166,
+   "temp": 12.5,
+   "dewpt": 4.2,
+   "humidity": 57,
+   "pressure": 1007.5
   },
   "IARGYR10": {
-   "obsTime": 1798468249,
-   "temp": 13.1,
-   "dewpt": 4.7,
-   "humidity": 57,
+   "obsTime": 1798469165,
+   "temp": 12.6,
+   "dewpt": 4.6,
+   "humidity": 58,
    "pressure": 1021.7
   },
+  "IALIMO16": {
+   "obsTime": 1798469174,
+   "temp": 12.9,
+   "dewpt": 4.4,
+   "humidity": 57,
+   "pressure": 1004.7
+  },
   "IILIOU4": {
-   "obsTime": 1798468280,
-   "temp": 14,
+   "obsTime": 1798469176,
+   "temp": 13.2,
    "dewpt": 3.8,
-   "humidity": 50,
-   "pressure": 1009.3
+   "humidity": 53,
+   "pressure": 1009.5
   },
   "IMARAT24": {
-   "obsTime": 1798468278,
-   "temp": 12.8,
-   "dewpt": 8.6,
-   "humidity": 76,
-   "pressure": 1005.1
+   "obsTime": 1798469190,
+   "temp": 11.8,
+   "dewpt": 8.2,
+   "humidity": 79,
+   "pressure": 1004.1
   },
   "IMARAT19": {
-   "obsTime": 1798468278,
-   "temp": 12,
-   "dewpt": 8.4,
+   "obsTime": 1798469190,
+   "temp": 11.7,
+   "dewpt": 8.1,
    "humidity": 79,
    "pressure": 1016.9
   },
   "IMARAT16": {
-   "obsTime": 1798468200,
-   "temp": 11.8,
-   "dewpt": 7.7,
-   "humidity": 76,
-   "pressure": 1017.1
+   "obsTime": 1798468800,
+   "temp": 11.4,
+   "dewpt": 7.2,
+   "humidity": 75,
+   "pressure": 1016.9
   }
  }
 }
