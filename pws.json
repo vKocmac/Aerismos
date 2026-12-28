@@ -1,60 +1,67 @@
 {
- "fetched": "2026-12-28T14:46:44.210Z",
+ "fetched": "2026-12-28T15:05:25.187Z",
  "stations": {
+  "IALIMO14": {
+   "obsTime": 1798470293,
+   "temp": 12.3,
+   "dewpt": 4.8,
+   "humidity": 60,
+   "pressure": 1005.8
+  },
+  "IALIMO16": {
+   "obsTime": 1798470291,
+   "temp": 12.3,
+   "dewpt": 4.9,
+   "humidity": 61,
+   "pressure": 1004.7
+  },
+  "IARGYR10": {
+   "obsTime": 1798470279,
+   "temp": 12.2,
+   "dewpt": 4.6,
+   "humidity": 60,
+   "pressure": 1021.7
+  },
   "IARGYR9": {
-   "obsTime": 1798469100,
-   "temp": 14,
+   "obsTime": 1798470205,
+   "temp": 13,
    "dewpt": 5,
-   "humidity": 55,
+   "humidity": 59,
    "pressure": 1007.8
   },
   "IARGYR7": {
-   "obsTime": 1798469166,
-   "temp": 12.5,
-   "dewpt": 4.2,
-   "humidity": 57,
-   "pressure": 1007.5
-  },
-  "IARGYR10": {
-   "obsTime": 1798469165,
-   "temp": 12.6,
-   "dewpt": 4.6,
-   "humidity": 58,
-   "pressure": 1021.7
-  },
-  "IALIMO16": {
-   "obsTime": 1798469174,
-   "temp": 12.9,
-   "dewpt": 4.4,
-   "humidity": 57,
-   "pressure": 1004.7
+   "obsTime": 1798470306,
+   "temp": 12.2,
+   "dewpt": 4.3,
+   "humidity": 59,
+   "pressure": 1007.8
   },
   "IILIOU4": {
-   "obsTime": 1798469176,
-   "temp": 13.2,
-   "dewpt": 3.8,
-   "humidity": 53,
+   "obsTime": 1798470312,
+   "temp": 12.6,
+   "dewpt": 4.1,
+   "humidity": 56,
    "pressure": 1009.5
   },
   "IMARAT24": {
-   "obsTime": 1798469190,
-   "temp": 11.8,
-   "dewpt": 8.2,
-   "humidity": 79,
+   "obsTime": 1798470319,
+   "temp": 10.9,
+   "dewpt": 7.5,
+   "humidity": 80,
    "pressure": 1004.1
   },
-  "IMARAT19": {
-   "obsTime": 1798469190,
-   "temp": 11.7,
-   "dewpt": 8.1,
-   "humidity": 79,
+  "IMARAT16": {
+   "obsTime": 1798470000,
+   "temp": 10.6,
+   "dewpt": 6.2,
+   "humidity": 74,
    "pressure": 1016.9
   },
-  "IMARAT16": {
-   "obsTime": 1798468800,
-   "temp": 11.4,
-   "dewpt": 7.2,
-   "humidity": 75,
+  "IMARAT19": {
+   "obsTime": 1798470318,
+   "temp": 10.7,
+   "dewpt": 8,
+   "humidity": 84,
    "pressure": 1016.9
   }
  }
