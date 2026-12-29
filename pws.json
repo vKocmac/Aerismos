@@ -1,68 +1,68 @@
 {
- "fetched": "2026-12-29T17:31:40.406Z",
+ "fetched": "2026-12-29T17:46:16.896Z",
  "stations": {
-  "IARGYR10": {
-   "obsTime": 1798565450,
-   "temp": 11.8,
-   "dewpt": 2.6,
-   "humidity": 54,
-   "pressure": 1027.8
-  },
-  "IALIMO14": {
-   "obsTime": 1798565453,
-   "temp": 11.1,
-   "dewpt": 3.3,
-   "humidity": 59,
-   "pressure": 1011.9
-  },
-  "IARGYR7": {
-   "obsTime": 1798565479,
-   "temp": 11.7,
-   "dewpt": 2.4,
-   "humidity": 53,
-   "pressure": 1013.2
-  },
-  "IALIMO16": {
-   "obsTime": 1798565476,
-   "temp": 11.6,
-   "dewpt": 3,
-   "humidity": 56,
-   "pressure": 1010.8
-  },
   "IARGYR9": {
-   "obsTime": 1798565412,
+   "obsTime": 1798566278,
    "temp": 11.1,
    "dewpt": 2.9,
    "humidity": 57,
    "pressure": 1013.9
   },
-  "IILIOU4": {
-   "obsTime": 1798565491,
+  "IALIMO14": {
+   "obsTime": 1798566293,
+   "temp": 11,
+   "dewpt": 3.6,
+   "humidity": 60,
+   "pressure": 1011.9
+  },
+  "IARGYR7": {
+   "obsTime": 1798566343,
    "temp": 11.6,
-   "dewpt": 2.4,
-   "humidity": 53,
+   "dewpt": 2.5,
+   "humidity": 54,
+   "pressure": 1013.9
+  },
+  "IARGYR10": {
+   "obsTime": 1798566299,
+   "temp": 11.5,
+   "dewpt": 3,
+   "humidity": 56,
+   "pressure": 1027.8
+  },
+  "IALIMO16": {
+   "obsTime": 1798566353,
+   "temp": 11.7,
+   "dewpt": 3.3,
+   "humidity": 57,
+   "pressure": 1010.8
+  },
+  "IILIOU4": {
+   "obsTime": 1798566358,
+   "temp": 11.3,
+   "dewpt": 2.3,
+   "humidity": 54,
    "pressure": 1015.6
   },
-  "IMARAT24": {
-   "obsTime": 1798565491,
+  "IMARAT16": {
+   "obsTime": 1798566000,
    "temp": 8.3,
    "dewpt": 4.1,
    "humidity": 75,
-   "pressure": 1009.8
+   "pressure": 1022.7
   },
   "IMARAT19": {
-   "obsTime": 1798565491,
-   "temp": 8,
-   "dewpt": 3.6,
-   "humidity": 74,
+   "obsTime": 1798566366,
+   "temp": 8.7,
+   "dewpt": 3.4,
+   "humidity": 70,
    "pressure": 1023
   },
-  "IMARAT16": {
-   "obsTime": 1798565400,
-   "temp": 8.4,
-   "dewpt": 4.3,
-   "humidity": 75,
-   "pressure": 1022.7
+  "IMARAT24": {
+   "obsTime": 1798566367,
+   "temp": 8.2,
+   "dewpt": 4.4,
+   "humidity": 77,
+   "pressure": 1009.8
   }
  }
 }
