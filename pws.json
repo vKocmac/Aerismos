@@ -1,68 +1,61 @@
 {
- "fetched": "2027-01-02T08:16:58.208Z",
+ "fetched": "2027-01-02T08:31:58.408Z",
  "stations": {
-  "IARGYR7": {
-   "obsTime": 1798877791,
-   "temp": 16.1,
-   "dewpt": 10.8,
-   "humidity": 71,
-   "pressure": 1006.8
-  },
-  "IALIMO14": {
-   "obsTime": 1798877751,
-   "temp": 16.2,
-   "dewpt": 10.9,
-   "humidity": 71,
-   "pressure": 1004.7
-  },
   "IARGYR10": {
-   "obsTime": 1798877763,
-   "temp": 16.9,
-   "dewpt": 11.1,
-   "humidity": 69,
+   "obsTime": 1798878678,
+   "temp": 17.2,
+   "dewpt": 11.8,
+   "humidity": 71,
    "pressure": 1020.7
   },
-  "IARGYR9": {
-   "obsTime": 1798877734,
-   "temp": 16.7,
-   "dewpt": 11.1,
+  "IALIMO14": {
+   "obsTime": 1798878651,
+   "temp": 17.2,
+   "dewpt": 11.7,
    "humidity": 70,
+   "pressure": 1004.7
+  },
+  "IARGYR7": {
+   "obsTime": 1798878691,
+   "temp": 16.3,
+   "dewpt": 11.2,
+   "humidity": 72,
    "pressure": 1006.8
   },
-  "IALIMO16": {
-   "obsTime": 1798877793,
-   "temp": 16.6,
-   "dewpt": 11,
-   "humidity": 70,
-   "pressure": 1003.7
+  "IARGYR9": {
+   "obsTime": 1798878584,
+   "temp": 17.2,
+   "dewpt": 11.9,
+   "humidity": 72,
+   "pressure": 1006.8
   },
   "IILIOU4": {
-   "obsTime": 1798877807,
-   "temp": 16.2,
-   "dewpt": 10.5,
+   "obsTime": 1798878703,
+   "temp": 16.5,
+   "dewpt": 10.8,
    "humidity": 69,
-   "pressure": 1008.5
-  },
-  "IMARAT16": {
-   "obsTime": 1798877400,
-   "temp": 17.5,
-   "dewpt": 11.3,
-   "humidity": 67,
-   "pressure": 1015.6
+   "pressure": 1008.8
   },
   "IMARAT24": {
-   "obsTime": 1798877802,
+   "obsTime": 1798878702,
    "temp": 18,
-   "dewpt": 11.1,
-   "humidity": 64,
+   "dewpt": 11.5,
+   "humidity": 66,
    "pressure": 1003
   },
   "IMARAT19": {
-   "obsTime": 1798877802,
-   "temp": 17.7,
-   "dewpt": 10.8,
-   "humidity": 64,
+   "obsTime": 1798878714,
+   "temp": 17.5,
+   "dewpt": 12,
+   "humidity": 70,
    "pressure": 1015.9
+  },
+  "IMARAT16": {
+   "obsTime": 1798878600,
+   "temp": 17.6,
+   "dewpt": 11.8,
+   "humidity": 69,
+   "pressure": 1015.6
   }
  }
 }
